@@ -39,7 +39,7 @@ First things lets set our events. For ease of use I'm just going to paste all th
      });     
 
      mybot.on("Bot_RawMessage", function(msg){     
-    });    
+     });    
 `
 * `Bot_Init` Called when we start our bot.     
 * `Bot_Ready` Called when the bot as successfully logged into Discord. (usually takes 1-2s)       
