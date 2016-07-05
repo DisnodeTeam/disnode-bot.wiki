@@ -2,7 +2,7 @@ This tutorial will get on started on making a bot using all the available featur
 
 # Installing Disnode
 `npm install disnode --save`
-That simple! Note you will most likly have to compile many of the C Files used by 3rd party packages. Heres a great tutorial on how to set this up, but if its already setup on your machine, it should just build automatically.
+That simple! Note you will most likely have to compile many of the C Files used by 3rd party packages. Heres a great tutorial on how to set this up, but if its already setup on your machine, it should just build automatically.
 
 # Getting API Keys
 ## Discord
