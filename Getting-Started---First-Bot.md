@@ -30,7 +30,9 @@ Now we have the base of our code and can start the bot by calling
 Nothing will happen. Sorry to get you hyped but we havn't assigned it to do anything. So shall we make it do something?
 
 First things lets set our events. For ease of use I'm just going to paste all the events here and explain them.
-`    mybot.on("Bot_Init", function () {      
+`    
+
+     mybot.on("Bot_Init", function () {   
      });  
    
      mybot.on("Bot_Ready", function(){      
