@@ -40,7 +40,7 @@ mybot.on("Bot_RawMessage", function(msg){
 `
 * `Bot_Init` Called when we start our bot.
 * `Bot_Ready` Called when the bot as successfully logged into Discord. (usually takes 1-2s)
-* 'Bot_RawMessage` Called when Any Message is sent in any channel or server. Good for logging but for running commands we have our own system you might enjoy ;)
+* `Bot_RawMessage` Called when Any Message is sent in any channel or server. Good for logging but for running commands we have our own system you might enjoy ;)
 
 ```
 TO BE CONTINUED
