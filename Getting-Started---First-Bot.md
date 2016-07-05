@@ -42,7 +42,7 @@ First things lets set our events. For ease of use I'm just going to paste all th
      });    
 `
 * `Bot_Init` Called when we start our bot.     
-* `Bot_Ready` Called when the bot as successfully logged into Discord. (usually takes 1-2s)       
+* `Bot_Ready` Called when the bot has successfully logged into Discord. (usually takes 1-2s)       
 * `Bot_RawMessage` Called when Any Message is sent in any channel or server. Good for logging but for running commands we       have our own system you might enjoy ;)     
 
 ```
