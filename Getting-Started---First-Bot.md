@@ -31,12 +31,14 @@ Nothing will happen. Sorry to get you hyped but we havn't assigned it to do anyt
 
 First things lets set our events. For ease of use I'm just going to paste all the events here and explain them.
 `
-mybot.on("Bot_Init", function () {      
-});     
-mybot.on("Bot_Ready", function(){      
-};     
-mybot.on("Bot_RawMessage", function(msg){     
-});    
+     mybot.on("Bot_Init", function () {      
+     });  
+   
+     mybot.on("Bot_Ready", function(){      
+     });     
+
+     mybot.on("Bot_RawMessage", function(msg){     
+     });    
 `
 * `Bot_Init` Called when we start our bot.     
 * `Bot_Ready` Called when the bot as successfully logged into Discord. (usually takes 1-2s)       
