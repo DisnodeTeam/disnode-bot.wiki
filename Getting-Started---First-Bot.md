@@ -30,15 +30,15 @@ Now we have the base of our code and can start the bot by calling
 Nothing will happen. Sorry to get you hyped but we havn't assigned it to do anything. So shall we make it do something?
 
 First things lets set our events. For ease of use I'm just going to paste all the events here and explain them.
-`    mybot.on("Bot_Init", function () {      `
-     `});  `
+`    mybot.on("Bot_Init", function () {      
+     });  
    
-     `mybot.on("Bot_Ready", function(){      `
-     `});     `
+     mybot.on("Bot_Ready", function(){      
+     });     
 
-     `mybot.on("Bot_RawMessage", function(msg){     `
-     `});    `
-
+     mybot.on("Bot_RawMessage", function(msg){     
+    });    
+`
 * `Bot_Init` Called when we start our bot.     
 * `Bot_Ready` Called when the bot as successfully logged into Discord. (usually takes 1-2s)       
 * `Bot_RawMessage` Called when Any Message is sent in any channel or server. Good for logging but for running commands we       have our own system you might enjoy ;)     
