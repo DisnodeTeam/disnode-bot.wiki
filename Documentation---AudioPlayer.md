@@ -18,5 +18,5 @@
 
 ### findConnection(id, cb)
 * This function's job is to verify that the given id matches a voice connection and send what voiceConenction it uses through the callback. this is used only internally in Audio Player to find what server to play audio on
-* id is the  voice id of the voice channel to stop audio playback on
+* id is the  voice id of the voice channel to do audio playback on
 * cb is the callback used to send the verified connection object back to the function that needs it
