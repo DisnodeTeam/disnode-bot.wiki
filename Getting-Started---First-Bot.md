@@ -22,7 +22,7 @@ First things first lets require disnode at the top of our code.
 Then we are going to create our bot using the Disnode constructor. We pass in our Discord Bot User Token. Now keep this private and out of your git commits (trust me).   
 `var mybot = new DisnodeBot("DISCORD_BOTUSER_TOKEN")`
 
-Now we are going to create an empty object for storing custom commands we right inside this bot class. More in this coming in a later tutorial.
+Now we are going to create an empty object for storing custom commands we write inside this bot class. More in this coming in a later tutorial.
 `var myCommands = {}`
 
 Now we have the base of our code and can start the bot by calling  
