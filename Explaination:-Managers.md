@@ -23,7 +23,7 @@ The Example above inports the Command Handler managers and plugins in the option
 ### Run Down
 3rd Party Managers are almost as simple as they share the same code as Core Managers, but they are located externally.   After you import a 3rd Party Manager, you can load it the same way, although you will also need to know the path.
 ### Code
-`testBot.addManager({name:"CommandHandler",path:"./3rdPartyManager", options:{prefix: "!"}});`     
+`testBot.addManager({name:"3rdPartyManager",path:"./3rdPartyManager.js", options:{prefix: "!"}});`     
 The Example above inports the Command Handler managers and plugins in the option for prefix. Note that no path is required since its located inside DisnodeLib/ like all Core Managers;
 
 # Using Managers
@@ -35,7 +35,8 @@ By Default your managers should be all set to go. The default commands have be i
 To write managers you can first start off using the template below. The options object is a object that contains the options passed into on creation and a reference to Disnode. (options.disnode). All you have to do it right the class, add defaultConfig, and export it!
 
 ## Example Manager
-`"use strict"
+`
+    "use strict"
 
     class TestManager{
       constructor(options){
