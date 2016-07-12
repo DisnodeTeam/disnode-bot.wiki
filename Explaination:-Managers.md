@@ -24,7 +24,7 @@ The Example above inports the Command Handler managers and plugins in the option
 3rd Party Managers are almost as simple as they share the same code as Core Managers, but they are located externally.   After you import a 3rd Party Manager, you can load it the same way, although you will also need to know the path.
 ### Code
 `testBot.addManager({name:"3rdPartyManager",path:"./3rdPartyManager.js", options:{prefix: "!"}});`     
-The Example above inports the Command Handler managers and plugins in the option for prefix. Note that no path is required since its located inside DisnodeLib/ like all Core Managers;
+The Example above imports a 3rd party manager from the path and plugins in the option for prefix. 
 
 # Using Managers
 By Default your managers should be all set to go. The default commands have be imported by default into your bot's config and the plugin as been initialized. Although if you choose to access Managers in code its quiet simple. You can refrence managers by just referring to <Bot>.<MANAGER>. Thats it! Note the name of the object is the same name you used to add it!
