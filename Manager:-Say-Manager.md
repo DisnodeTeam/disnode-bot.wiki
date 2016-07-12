@@ -9,11 +9,11 @@ _none_
 ### Add Say    
 **Creates A New Custom Say Command**         
 `
-         "cmd": "addSay",         
-         "context": "SayManager",        
-         "run": "cmdAddSay",        
-         "desc": "Tests Context Calling!",       
-          "usage": "testcontext"
+         "cmd": "addSay",
+          "context": "SayManager",
+          "run": "cmdAddSay",
+          "desc": "Create a new say command!",
+          "usage": "addSay [command] [response]"
 `         
 
 # Manager Functions 
