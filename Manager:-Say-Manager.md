@@ -16,8 +16,8 @@ _none_
           "usage": "testcontext"
 `         
 
-# Manager Functions
-### addSayCommand(command, say)
-**Creates a Say Command**        
-`command` [String] - Command
-`say` [String] - String to Print on Command
+# Manager Functions 
+### addSayCommand(command, say)     
+**Creates a Say Command**            
+`command` [String] - Command        
+`say` [String] - String to Print on Command    
