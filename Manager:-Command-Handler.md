@@ -10,7 +10,7 @@ NO COMMANDS
 # Manager Functions
 ### LoadList(newList)
 **Loads Commands from a List**        
-* `newList` [Object Array of Commands] - Array Of Commands to Import
+* `newList` [Object Array of Commands] - Array Of Commands to Import    
 ### AddContext(context, name)
 **Adds A Context**      
 * `context` [Object] - Context of Commands, Usually the Manager Class, or Bot Command Object
