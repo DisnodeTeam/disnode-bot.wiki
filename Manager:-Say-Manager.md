@@ -19,5 +19,5 @@ _none_
 # Manager Functions 
 ### addSayCommand(command, say)     
 **Creates a Say Command**            
-`command` [String] - Command        
-`say` [String] - String to Print on Command    
+* `command` [String] - Command        
+* `say` [String] - String to Print on Command    
